@@ -1,0 +1,9 @@
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+msal
+requests
+pdfplumber
+google-cloud-storage
+google-cloud-bigquery
+google-cloud-aiplatform

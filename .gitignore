@@ -1,0 +1,17 @@
+# Entornos virtuales
+venv/
+__pycache__/
+*.pyc
+
+# Credenciales y Secretos (¡NO SUBIR!)
+credentials.json
+token.json
+ms_token_cache.bin
+
+# Archivos descargados y temporales
+downloads/
+facturas_encontradas.json
+facturas_procesadas.json
+
+# Sistema
+.DS_Store
