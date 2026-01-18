@@ -22,6 +22,23 @@ Para que el backend pueda acceder a tu cuenta de Gmail, necesitamos credenciales
     *   **Importante:** En "Usuarios de prueba", añade tu correo: `velasquezo.jov@gmail.com`.
     *   Guarda y continúa.
 
+## 🚀 Roadmap y Futuros Módulos
+
+Este proyecto es el módulo base de un sistema ERP más grande. Los siguientes pasos planificados incluyen:
+
+- [ ] **Módulo de Interfaz Web (Dashboard)**: Visualización de gastos y aprobación de facturas.
+- [ ] **Módulo de Automatización**: Ejecución programada (Crontab/Cloud Functions).
+- [ ] **Módulo de Conciliación Bancaria**: Comparar facturas extraídas con movimientos bancarios.
+- [ ] **Módulo de Compras**: Gestión de órdenes de compra y proveedores.
+
+## 🤝 Contribución
+
+1.  Hacer Fork del repositorio.
+2.  Crear rama (`git checkout -b feature/nueva-funcionalidad`).
+3.  Commit (`git commit -m 'Añadir nueva funcionalidad'`).
+4.  Push (`git push origin feature/nueva-funcionalidad`).
+5.  Abrir Pull Request.
+
 4.  **Crear credenciales:**
     *   Ve a "APIs y servicios" > "Credenciales".
     *   Haz clic en "Crear credenciales" > "ID de cliente de OAuth".
